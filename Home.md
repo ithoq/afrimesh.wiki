@@ -5,25 +5,25 @@ Afrimesh
 
 The ability to easily create an IP network in rural areas, developing countries and disaster zones makes it much easier for people to communicate with one another.
 
-Building on the innovative research efforts and tireless support of the Wireless Africa group at the Meraka Institute of the CSIR, the sometimes terrifying growth of the Scarborough Wireless Users Group and tools developed by the Open Mesh team Afrimesh provides a simple management dashboard helping network operators create and sustain resilient communications networks with a minimum of fuss.
+Building on the innovative research efforts and tireless support of the [Wireless Africa](http://wirelessafrica.meraka.org.za) group at the Meraka Institute of the CSIR, the sometimes terrifying growth of the [Scarborough Wireless Users Group](http://swug.za.net) and tools developed by the [Open Mesh](http://www.open-mesh.net) team Afrimesh provides a simple management dashboard helping network operators create and sustain resilient communications networks with a minimum of fuss.
 
 ## Featuring
-* Powerful mesh network routing with B.A.T.M.A.N.
-* Dynamic GIS visualization of your mesh on OpenStreetMap maps.
+* Powerful mesh network routing with [Open Mesh](http://www.open-mesh.net)
+* Dynamic GIS visualization of your mesh on [OpenStreetMap](http://openstreetmaps.org) maps.
 * Plan your network using the terrain elevation map.
 * Visualize live health&traffic information for any mesh node.
 * Keep inventory of your network devices.
 * Monitor the health&usage of your Internet gateway.
-* Monitor live network accounting information from pmacct.
+* Monitor live network accounting information from [pmacct](http://www.pmacct.net).
 * View network status & log messages in realtime.
-* Customer management interface featuring FreeRADIUS support.
-* Customer authentication featuring coova-chilli support.
+* Customer management interface featuring [FreeRADIUS](http://www.freeradius.org) support.
+* Customer authentication featuring [coova-chilli](http://coova.org/wiki/index.php/CoovaChilli) support.
 * Online help and live chat support.
 * Intelligent configuration assistance.
 * Build and manage mesh networks even without an Internet connection.
-* Now supports the VillageTelco Mesh Potato.
+* Now supports the [VillageTelco](http://www.villagetelco.org) Mesh Potato.
 
-## Getting
+## [[Getting Started]]
 * [Installation instructions](http://groups.google.com/group/afrimesh-devel)
 
 ## Mailing Lists
