@@ -15,7 +15,8 @@ On older versions of Ubuntu you may need to run this instead:
 	sudo sh -c "echo deb http://ppa.launchpad.net/afrimesh/ppa/ubuntu hardy main >> /etc/apt/sources.list"
 	sudo apt-get update
 
-![Ubuntu Terminal](http://afrimesh.googlecode.com/svn/wiki/Installation.images/ubuntu-terminal.png)
+![Ubuntu Terminal](https://help.github.com/assets/images/help/profile/top_right_avatar.png)
+http://afrimesh.googlecode.com/svn/wiki/Installation.images/ubuntu-terminal.png
 
 You should only ever have to do this once to access all present
 and future Afrimesh releases from your machine.
