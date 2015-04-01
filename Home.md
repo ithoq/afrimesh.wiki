@@ -1,3 +1,6 @@
+Afrimesh
+========
+
 ##### Easy management for wireless mesh networks.
 
 The ability to easily create an IP network in rural areas, developing countries and disaster zones makes it much easier for people to communicate with one another.
