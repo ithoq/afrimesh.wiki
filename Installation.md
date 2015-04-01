@@ -7,28 +7,22 @@ Before you can install the afrimesh-dashboard package you will need to add the A
 
 To do this, please open up a Terminal and run:
 
-```
-  sudo apt-add-repository ppa:afrimesh/ppa
-```
+	sudo apt-add-repository ppa:afrimesh/ppa
 
 On older versions of Ubuntu you may need to run this instead:
 
-```
-  sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 50CFBA3E
-  sudo sh -c "echo deb http://ppa.launchpad.net/afrimesh/ppa/ubuntu hardy main >> /etc/apt/sources.list"
-  sudo apt-get update
-```
+	sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 50CFBA3E
+	sudo sh -c "echo deb http://ppa.launchpad.net/afrimesh/ppa/ubuntu hardy main >> /etc/apt/sources.list"
+	sudo apt-get update
 
-![http://afrimesh.googlecode.com/svn/wiki/Installation.images/ubuntu-terminal.png](http://afrimesh.googlecode.com/svn/wiki/Installation.images/ubuntu-terminal.png)
+![Ubuntu Terminal](http://afrimesh.googlecode.com/svn/wiki/Installation.images/ubuntu-terminal.png)
 
 You should only ever have to do this once to access all present
 and future Afrimesh releases from your machine.
 
 Finally, you can install the afrimesh-dashboard package by running:
 
-```
-  sudo apt-get install afrimesh-dashboard
-```
+	sudo apt-get install afrimesh-dashboard
 
 Alternatively, the afrimesh-dashboard package will now also be
 available for installation from Synaptic Package Manager:
@@ -38,42 +32,28 @@ available for installation from Synaptic Package Manager:
 That's it!
 
 Now you can go on to: **Step 2 - Configure the Afrimesh Dashboard Server**
-
 ---
-
-
 
 ### Option 2 - OpenWRT ###
 
 TODO
-
 ---
-
-
 
 ### Option 3 - FreeBSD ###
 
 TODO
 
-```
-  cd /usr/ports/net-mgmt/afrimesh-dashboard
-  make install clean
-```
-
+	cd /usr/ports/net-mgmt/afrimesh-dashboard
+	make install clean
 ---
-
-
 
 ### Option 4 - From Source ###
 
 The latest stable version of the Afrimesh sources can always be
 obtained from: http://code.google.com/p/afrimesh/downloads/list
 
-```
-  make all
-  make install
-```
-
+	make all
+	make install
 ---
 
 
@@ -250,12 +230,7 @@ provided.
 The map can be zoomed using the controls, dragged by clicking anywhere
 on it with your mouse and the marker can be moved by clicking on it
 and dragging it.
-
 ---
-
-
-
-
 
 # Step 3 - Install Afrimesh on your mesh nodes #
 
